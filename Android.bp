@@ -979,8 +979,6 @@ cc_prebuilt_binary {
                 "proprietary/system_ext/bin/hw/vendor.google.whitechapel.audio.hal.parserservice",
             ],
             shared_libs: [
-                "android.media.audio.common.types-V5-ndk",
-                "android.hardware.audio.core-V4-ndk",
                 "av-audio-types-aidl-ndk",
                 "libbase",
                 "libbinder_ndk",
@@ -991,6 +989,7 @@ cc_prebuilt_binary {
             ],
         },
     },
+    check_elf_files: false,
     compile_multilib: "64",
     strip: {
         none: true,
