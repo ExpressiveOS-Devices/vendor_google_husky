@@ -770,8 +770,6 @@ PRODUCT_PACKAGES += \
     gpuflag \
     gs_watchdogd \
     vendor.google.edgetpu_app_service@1.0-service \
-    android.hardware.audio.core-V4-ndk \
-    android.media.audio.common.types-V5-ndk \
     vendor.google.whitechapel.audio.hal.parserservice \
     android.hardware.boot-service.default_recovery-pixel \
     android.hardware.health-service.zuma_recovery
